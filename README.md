@@ -1,7 +1,7 @@
 <p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/dom-based-cross-site-scripting/main/content/dom-based-cross-site-scripting.svg"></p>
 
 ## DOM-Based Cross-Site Scripting (DOM XSS)
-DOM-Based Cross-Site Scripting (DOM XSS) is a type of XSS vulnerability where client-side JavaScript processes data controlled by an attacker and writes it to the Document Object Model (DOM) using unsafe methods. The malicious script executes entirely within the victim's browser and is never processed or reflected by the server.
+DOM-Based Cross-Site Scripting (DOM XSS) is a type of XSS security vulnerability where client-side JavaScript processes data controlled by an attacker and writes it to the Document Object Model (DOM) using unsafe methods. The malicious script executes entirely within the victim's browser and is never processed or reflected by the server.
 
 ## How DOM XSS Works
 1. Identify Attacker-Controlled Input: The attacker identifies data sources controlled by the client, such as URL parameters, URL fragments (location.hash), cookies, localStorage, sessionStorage, or other browser-controlled values.
