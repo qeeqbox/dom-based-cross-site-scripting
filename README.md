@@ -9,13 +9,13 @@ DOM-Based Cross-Site Scripting (DOM XSS) is a type of XSS security vulnerability
 3. Unsafe DOM Manipulation: The application’s JavaScript inserts the attacker-controlled data into the DOM using unsafe methods like `innerHTML`, `outerHTML`, `document.write()`, or `insertAdjacentHTML()` without proper output encoding or sanitization.
 4. Script Execution: The browser interprets the injected content as executable HTML or JavaScript and runs the attacker's code.
 
-## Impact of DOM XSS
+## DOM XSS Impact
 - Session Hijacking: Attackers may steal session identifiers or authentication tokens stored in the browser, allowing them to impersonate the victim.
 - Sensitive Data Theft: Attackers can access sensitive information available in the browser, including personal data, application data, or information displayed on the page.
 - Unauthorized Actions: Attackers can execute JavaScript in the victim's browser to perform actions with the victim's permissions, such as altering settings or submitting requests.
 - Website Manipulation: Attackers can alter page content, inject fake forms, display misleading information, or redirect users to malicious websites.
 
-## Mitigation of DOM XSS
+## DOM XSS Mitigation
 - Use Safe DOM APIs: Utilize methods like `textContent`, `innerText`, or `createTextNode()` instead of unsafe methods such as `innerHTML`, `outerHTML`, `document.write()`, or `insertAdjacentHTML()` when displaying untrusted data.
 - Treat Client-Side Input as Untrusted: Treat data from URL parameters, URL fragments (location.hash), cookies, localStorage, sessionStorage, and other browser-controlled sources as untrusted. Apply appropriate encoding or sanitization before inserting any data into the DOM.
 - Avoid Dangerous JavaScript Functions: Steer clear of using `eval()`, `Function()`, `setTimeout()` with string arguments, `setInterval()` with string arguments, and other APIs that execute dynamically generated code.
